@@ -7,8 +7,8 @@ Legend: ✅ done · 🚧 in progress · ⏳ pending
 - ✅ Working brand chosen: **oo** with infinity / interlocking-rings logo concept
 
 ## Phase 1 — Foundation
-- 🚧 Repository, README, tracking docs
-- ⏳ Requirements & MVP scope (`docs/01-requirements.md`)
+- ✅ Repository, README, tracking docs
+- ✅ Requirements & MVP scope (`docs/01-requirements.md`)
 - ⏳ Architecture, data model, journey, design system, privacy docs
 - ⏳ Local infrastructure (docker-compose)
 - ⏳ Backend skeleton (Spring Boot, Modulith, Flyway, health check, tests)
