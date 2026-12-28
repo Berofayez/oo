@@ -1,0 +1,14 @@
+{
+  "name": "oo",
+  "displayName": "oo",
+  "tagline": "Faith. Character. Connection.",
+  "slug": "oo-app",
+  "scheme": "oo",
+  "bundleIdentifier": "org.oo.app",
+  "androidPackage": "org.oo.app",
+  "colors": {
+    "primary": "#203C32",
+    "background": "#F3EFE5",
+    "accent": "#B69B68"
+  }
+}

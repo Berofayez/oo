@@ -1,0 +1,16 @@
+{
+  "brand": {
+    "tagline": "Faith. Character. Connection."
+  },
+  "welcome": {
+    "title": "Get to know the person first",
+    "body": "A place for Oriental Orthodox Christians who are seeking marriage. Discover faith, character and values before appearance.",
+    "createAccount": "Create account",
+    "signIn": "I already have an account",
+    "language": "Language",
+    "comingSoon": "Coming soon"
+  },
+  "language": {
+    "restartNotice": "The app will restart to apply the new layout direction."
+  }
+}
