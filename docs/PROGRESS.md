@@ -9,7 +9,7 @@ Legend: ✅ done · 🚧 in progress · ⏳ pending
 ## Phase 1 — Foundation
 - ✅ Repository, README, tracking docs
 - ✅ Requirements & MVP scope (`docs/01-requirements.md`)
-- ⏳ Architecture, data model, journey, design system, privacy docs
+- ✅ Architecture, data model, journey, design system, privacy docs
 - ⏳ Local infrastructure (docker-compose)
 - ⏳ Backend skeleton (Spring Boot, Modulith, Flyway, health check, tests)
 - ⏳ Mobile skeleton (Expo, brand config, i18n EN/AR + RTL, theme tokens)
