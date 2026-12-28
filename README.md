@@ -15,7 +15,7 @@ oo/
 ├── apps/
 │   ├── mobile/        # React Native + Expo + TypeScript (iOS & Android)
 │   └── admin/         # Web admin dashboard (planned, Phase 6)
-├── backend/           # Java 21 + Spring Boot modular monolith
+├── backend/           # Java 25 + Spring Boot modular monolith
 ├── infra/             # docker-compose for local dev, deployment configs
 └── docs/              # Requirements, design, ADRs, progress tracking
 ```

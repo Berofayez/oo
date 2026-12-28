@@ -1,0 +1,31 @@
+package org.oo.app.shared.web;
+
+import org.springframework.http.HttpStatus;
+
+/**
+ * Base class for expected, client-facing errors. {@code code} is a stable machine-readable
+ * identifier (snake_case); the message must be safe to show and contain no personal data.
+ */
+public class ApiException extends RuntimeException {
+
+	private final HttpStatus status;
+	private final String code;
+
+	public ApiException(HttpStatus status, String code, String message) {
+		super(message);
+		this.status = status;
+		this.code = code;
+	}
+
+	public HttpStatus status() {
+		return status;
+	}
+
+	public String code() {
+		return code;
+	}
+
+	public static ApiException notFound(String code, String message) {
+		return new ApiException(HttpStatus.NOT_FOUND, code, message);
+	}
+}

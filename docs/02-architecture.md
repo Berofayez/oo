@@ -12,7 +12,7 @@ Status: **Draft v0.1**
           │ HTTPS JSON (REST /api/v1) + WebSocket (chat)
           ▼                            ▼
 ┌─────────────────────────────────────────────────────┐
-│ Backend — Spring Boot 3 · Java 21 · modular monolith│
+│ Backend — Spring Boot 4 · Java 25 · modular monolith│
 │ (Spring Modulith verifies module boundaries)        │
 └───┬─────────────────┬─────────────────┬─────────────┘
     ▼                 ▼                 ▼

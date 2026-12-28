@@ -1,0 +1,12 @@
+# Production: all connection settings come from environment variables (no defaults).
+spring:
+  datasource:
+    url: ${OO_DB_URL}
+    username: ${OO_DB_USER}
+    password: ${OO_DB_PASSWORD}
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
